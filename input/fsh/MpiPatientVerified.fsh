@@ -9,7 +9,9 @@ Description: "MPI Patient identified upon admission."
 * name[official] 1.. MS
 * name[official] ^short = "Official name"
 * gender ^short = "Sex"
-* communication.language from $langs-VS // see rida lisatud
+// keeled as an additional required binding: replacing the core all-languages binding fails the IG Publisher subset check
+* communication.language ^binding.additional[+].purpose = #required
+* communication.language ^binding.additional[=].valueSet = $langs-VS
 
 
 
