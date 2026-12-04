@@ -22,3 +22,10 @@ out-fsh
 /output
 /temp
 /template
+
+# Local build helper scripts (IG Publisher rejects scripts committed to the IG repository)
+/_build.*
+/_gencontinuous.*
+/_genonce.*
+/_updatePublisher.*
+/docker-build.sh

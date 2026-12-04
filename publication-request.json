@@ -1,0 +1,9 @@
+{
+  "package-id": "ee.fhir.mpi",
+  "version": "1.6.0",
+  "path": "https://fhir.ee/mpi/1.6.0",
+  "status": "trial-use",
+  "sequence": "STU 1",
+  "desc": "Trial use release 1.6.0",
+  "first": false
+}
