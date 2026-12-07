@@ -40,8 +40,7 @@ jobs:
       uses: docker://hl7fhir/ig-publisher-base:latest
       with:
         # Run the publisher - don't run the batch script but run the line directly
-        # Quoted: an unquoted " #" would start a YAML comment and drop "#local-template"
-        args: 'java -Xmx6g -jar ./input-cache/publisher.jar publisher -ig . -package-cache-folder ./fhir-package-cache -trust-template #local-template'
+        args: java -Xmx6g -jar ./input-cache/publisher.jar publisher -ig . -package-cache-folder ./fhir-package-cache
 
     - name: Upload Artifact
       uses: actions/upload-pages-artifact@v3

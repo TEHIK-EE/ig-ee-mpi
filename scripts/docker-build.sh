@@ -16,5 +16,5 @@ docker run --rm \
   -v "$PWD":/ig -v "$HOME/.fhir/packages":/root/.fhir/packages -w /ig \
   --entrypoint /bin/sh hl7fhir/ig-publisher-base:latest \
   -c 'npm install -g fsh-sushi >/dev/null 2>&1 && export PATH="$(npm prefix -g)/bin:$PATH" &&
-      java -Xmx6g -jar input-cache/publisher.jar publisher -ig . -trust-template "#local-template" "$@"' \
+      java -Xmx6g -jar input-cache/publisher.jar publisher -ig . "$@"' \
   sh "$@"

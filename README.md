@@ -4,6 +4,8 @@ Implementation Guide for Estonian Master Patient Index (PÜT)
 
 https://github.tehik.ee/ig-ee-mpi/index.html
 
+The look of the IG (logo, colours, header) comes from [ig-template](https://github.com/TEHIK-EE/ig-template), set by `template` in [ig.ini](ig.ini).
+
 ## Building locally
 
 To check a build locally, use one of the scripts in `scripts/` (run from any directory):

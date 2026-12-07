@@ -20,4 +20,4 @@ if ! command -v jekyll >/dev/null; then
 fi
 
 export JAVA_TOOL_OPTIONS="${JAVA_TOOL_OPTIONS:-} -Dfile.encoding=UTF-8"
-exec java -jar "$jar" publisher -ig . -trust-template "#local-template" "$@"
+exec java -jar "$jar" publisher -ig . "$@"
