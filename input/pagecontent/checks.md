@@ -62,7 +62,8 @@ riigikoodita siis riigikood lisatakse telefoninumbrile automaatselt.
 ##### Emailid
 
 Emaili valideeritakse regexi valemi järgi:
-`^(?=.{1,64}@)[A-Za-z0-9_+-]+(\.[A-Za-z0-9_+-]+)*@[^-][A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*(\.[A-Za-z]{2,})$`.
+`^(?=.{1,64}@)[A-Za-z0-9_+-]+(\.[A-Za-z0-9_+-]+)*@([A-Za-z0-9]([A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,}$`.
+
 Salvestatakse ainult valiidsed emailid muutumata kujul.
 
 #### Aadress
