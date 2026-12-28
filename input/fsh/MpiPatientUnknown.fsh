@@ -41,7 +41,7 @@ Usage: #example
 * address
   * use = #temp
   * country = "EE"
-  * text = "Valukoja 10, Tallinn"
+  * text = "Harju maakond, Tallinn, Lasnamäe linnaosa, Valukoja tn 10"
   * extension[adsAdrId].valueCoding = https://fhir.ee/base/CodeSystem/ads-adr-id#2280361
   * extension[adsOid].valueCoding = https://fhir.ee/base/CodeSystem/ads-oid#ME03379409
 
