@@ -22,6 +22,12 @@ Kollektsiooni testimiseks peab TTO tellima õigused ee-dev keskkonnas X-tee teen
 * GOV/70009770/tis/mpi
 * GOV/70009770/tis/auth
 
+### Registraatori testisik
+
+Juhime tähelepanu, et registraatori rolli testisik tuleb luua Maksu- ja Tolliameti poolt Töötamise registri (TÖR) testkeskkonda ja võib võtta aega, mistõttu soovitame tellimuse TEHIKule esitada aegsasti, et vältida viivitusi edasises töös.
+
+Testisiku tellimiseks on vaja asutuse registrikoodi, mille poolt registraatori päringuid teostatakse (arenduspartner või tervishoiuteenuse osutaja või mõlemale eraldi testisikud).
+
 ### Autoriseerimine
 
 Autoriseerimine on protsess, mille käigus kasutaja saab õigusi/privileege teatud ressursidele.

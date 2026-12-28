@@ -1,5 +1,6 @@
 - Tehnilised nõuded
   - <input type="checkbox"/> Vajalikud ligipääsud on X-teel MPI teenustele [tellitud](dev.html#ligipääsud)
+  - <input type="checkbox"/> Registraatori rolli testimiseks on testisik TEHIKult [tellitud](dev.html#registraatori-testisik)
   - <input type="checkbox"/> Oskab teha [REST päringuid üle X-tee](https://blog.ria.ee/x-road-rest-tugi).
   - <input type="checkbox"/> Oskab küsida autoriseerimist tõendavat [juurdepääsutõendit](dev.html#autoriseerimine)
   - <input type="checkbox"/> Omab [FHIR tuge](http://fhir.hl7.org). Oskab kasutada [RESTful API-t](http://hl7.org/fhir/documentation.html).
