@@ -33,6 +33,7 @@ Instance: Disability
 InstanceOf: EEMPISocialHistoryDisability
 Description: "Example of patient disability"
 Usage: #example
+* language = #et
 * subject = Reference(Patient/pat1)
 * effectivePeriod.start = "2021-11-23"
 * valueCodeableConcept = $disability-level#KESKMINE_PUUE "keskmine puue"
