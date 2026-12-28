@@ -45,8 +45,8 @@ Usage: #example
 * address[0]
   * use = #work
   * country = "EE"
-  * postalCode = "14215"
-  * text = "Valukoja 10, Tallinn"
+  * postalCode = "11415"
+  * text = "Harju maakond, Tallinn, Lasnamäe linnaosa, Valukoja tn 10"
   * extension[adsAdrId].valueCoding = https://fhir.ee/base/CodeSystem/ads-adr-id#2280361
   * extension[adsOid].valueCoding = https://fhir.ee/base/CodeSystem/ads-oid#ME03379409
 * communication[0]

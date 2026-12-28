@@ -78,11 +78,15 @@ Eesti aadress on aadress, mille riigikood on `EE` (Eesti).
 
 MPI-sse saab salvestada ainult isiku lisa-aadress, ametlik elukoha aadress tuleb MPI-sse Rahvastikuregistrist automaatselt.
 
-- Eesti aadressi puhul on kohustuslik `ADR-ID` ja `ADS-OID` väärtus ADS registrist. Kõik teised väljad on informatiivsed ja ei oma sisulist tähendust. Vaata aadressi
+- Eesti aadressi puhul on kohustuslik `ADR-ID` ja `ADS-OID` väärtus ADS registrist. Aadressi salvestamisel on kõik teised väljad informatiivsed. Vaata aadressi
   kasutamise [juhiseid](https://fhir.ee/ig/ee-base/current/site/StructureDefinition-ee-address.html#notes) EEBase spetsifikatsioonis.
 - Kui `ADR-ID` olemas aga `ADS-OID` puudub siis teised aadressi väljad laetakse ADS-ist *ADR-ID* järgi.
 - Kui `ADS-OID` olemas aga `ADR-ID` puudub siis teised aadressi väljad laetakse ADS-ist *ADS-OID* järgi.
 - Kui `ADR-ID` ja `ADS-OID` puuduvad aga `text` on olemas, siis proovitakse leida unikaalne vaste ADS-ist teksti järgi.
+
+###### Aadressi kasutamine
+
+Väli `text` sisaldab ADS-ist tulnud aadressi Eestis kehtiva haldusjaotuse järgi. Aadressi kuvamisel ja kasutamisel tuleb lähtuda väljast `text`, riigi puhul väljast `country`.
 
 ###### Kvaliteedinõuded
 
