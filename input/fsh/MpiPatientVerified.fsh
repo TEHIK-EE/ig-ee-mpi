@@ -42,6 +42,16 @@ Usage: #example
   * family = "Bambus"
 * gender = #male
 * birthDate = "1973-02-10"
+* telecom[phone]
+  * extension[source].valueCoding = https://fhir.ee/mpi/CodeSystem/contact-source#RR "Rahvastikuregister"
+  * system = #phone
+  * value = "+37255555555"
+  * use = #mobile
+  * period.start = "2024-03-01"
+* telecom[email]
+  * system = #email
+  * value = "indrek.bambus@example.ee"
+  * period.start = "2026-10-12"
 * address[0]
   * use = #work
   * country = "EE"

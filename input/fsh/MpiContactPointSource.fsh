@@ -4,6 +4,7 @@ Title: "EE MPI Contact Source"
 Description: "Data source of the contact"
 * ^url = "https://fhir.ee/mpi/CodeSystem/contact-source"
 * ^status = #draft
+* ^experimental = false
 * ^publisher = "HL7 Estonia"
 * ^caseSensitive = true
 * #RR "Rahvastikuregister"
@@ -14,6 +15,7 @@ Title: "EE MPI Contact Source Value Set"
 Description: "Data sources of the contact"
 * ^url = "https://fhir.ee/mpi/ValueSet/contact-source"
 * ^status = #draft
+* ^experimental = false
 * ^publisher = "HL7 Estonia"
 * include codes from system EEMPIContactSource
 
