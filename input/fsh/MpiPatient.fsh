@@ -32,6 +32,8 @@ Description: "Common MPI limitations on Patient resource"
 * telecom ^slicing.discriminator.path = "system"
 * telecom ^slicing.rules = #closed
 * telecom ^short = "Patient contact information."
+* telecom.extension contains EEMPIContactPointSource named source 0..1 MS
+* telecom.extension[source] ^short = "Data source of the contact. Ignored on save."
 * telecom contains phone 0..* MS and email 0..* MS
 * telecom[phone].system = #phone
 * telecom[phone].system 1..1 MS
